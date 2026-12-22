@@ -45,7 +45,7 @@
 		"@typescript/native-preview": "^7.0.0-dev.20260702.3",
 		"@vitest/ui": "catalog:",
 		"eslint": "^10.17.0",
-		"fallow": "^3.31.0",
+		"fallow": "^3.59.1",
 		"jsdom": "^31.3.0",
 		"markdownlint-cli2": "^0.25.0",
 		"typescript": "^7.1.2",
